@@ -1,8 +1,7 @@
 # Hi, I'm Jiaxin Zhang 👋
 
-Computer Science at Hanoi University, based in Hanoi, Vietnam.
-
-I'm interested in artificial intelligence and machine learning, and in how AI tools can help students learn and build things. I'm involved in AI-related campus clubs and enjoy exploring new AI products.
+Computer Science  
+Hanoi University
 
 - 🎓 Hanoi University · Computer Science
 - 🤖 Interests: artificial intelligence, machine learning, data science, programming
