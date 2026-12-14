@@ -12,10 +12,10 @@ I study Information Technology at **Hanoi University** in Vietnam. I’m curious
 
 **AI skills I’m building** · Agents · Skills · MCP · Tool Calling
 
-[Explore my AI lab →](https://jiaxiiin.github.io/#lab)
+[![Explore my AI lab](https://img.shields.io/badge/Explore_my_AI_lab-%E2%86%92-F8EEE8?style=flat-square&labelColor=F8EEE8&color=995048)](https://jiaxiiin.github.io/#lab)
 
 ### Beyond the keyboard
 
 I love the gentle rhythm of a waltz, the turns of a Viennese waltz and the sharp accents of tango.
 
-[Little moments in Hanoi](https://jiaxiiin.github.io/#life) · [Website](https://jiaxiiin.github.io/) · [LinkedIn](https://www.linkedin.com/in/jiaxin-zhang-880032455/)
+[![Website](https://img.shields.io/badge/Website-jiaxiiin.github.io-F8EEE8?style=flat-square&logo=githubpages&logoColor=995048&labelColor=F8EEE8&color=995048)](https://jiaxiiin.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jiaxin_Zhang-F8EEE8?style=flat-square&logo=linkedin&logoColor=995048&labelColor=F8EEE8&color=995048)](https://www.linkedin.com/in/jiaxin-zhang-880032455/)
