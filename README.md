@@ -1,4 +1,4 @@
-[![Jiaxin Zhang · Trương Giai Hân — AI, code and dance](banner.png)](https://jiaxiiin.github.io/)
+[![Jiaxin Zhang · Trương Giai Hân — AI, code and dance](banner.webp)](https://jiaxiiin.github.io/)
 
 *Grace in every step, curiosity in every line of code.*
 
